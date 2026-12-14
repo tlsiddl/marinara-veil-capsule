@@ -1,0 +1,41 @@
+/* 베일 캡슐 케이스 */
+.vcap-wrap{display:block;margin:14px 0;white-space:normal;text-indent:0;text-align:left;font-style:normal;font-weight:400;-webkit-text-stroke:0;text-shadow:none}
+.vcap-wrap *{box-sizing:border-box;-webkit-text-stroke:0;text-shadow:none}
+.vcap{--bg:#1f1e23;--edge:#0e0e11;--dash:rgba(233,234,238,.38);--tx:#e9eaee;--hi:#f3f4f7;--mu:#9a9da6;--sub:#c9ccd3;--ln:#34333a;--chip:#6c6f78;font-family:'Gowun Batang',serif;color:var(--tx);word-break:keep-all;overflow-wrap:break-word;-webkit-text-size-adjust:100%;background:var(--bg);border:1px solid var(--edge);padding:5px;width:100%;margin:0 auto}
+/* 진행판 */
+.vcap-case{max-width:520px;border-radius:16px}
+.vcap-case>.vcap-in{border:1px dashed var(--dash);border-radius:12px;padding:14px 14px 12px}
+.vcap-head{display:flex;align-items:center;gap:10px}
+.vcap-v{flex:0 0 auto;width:30px;height:30px;line-height:26px;border:2px solid #b9bdc6;border-radius:50%;text-align:center;font-size:13px;font-weight:700;color:#b9bdc6}
+.vcap-room{font-size:11px;letter-spacing:1px;color:var(--mu)}
+.vcap-title{font-size:17px;font-weight:700;color:var(--hi)}
+.vcap-rules{margin-top:10px;padding:8px 10px;border-top:1px solid var(--ln);border-bottom:1px solid var(--ln);font-size:12.5px;line-height:1.75;color:var(--sub)}
+.vcap-pills{padding:14px 0 12px;text-align:center;line-height:0}
+.vcap-pills>div{max-width:250px;margin:0 auto}
+.vcap-pill{display:inline-block;margin:3px;width:54px;height:26px;line-height:24px;border-radius:999px;text-align:center;font-size:12px;font-weight:700;vertical-align:middle}
+.vcap-pill.is-sealed{border:1px solid var(--chip);background-color:#2b2a30;color:var(--hi)}
+.vcap-pill.is-done{border:1px solid var(--sub);background:var(--sub);color:var(--bg)}
+.vcap-pill.is-skip{border:1px dashed #55575f;color:#55575f;font-weight:400}
+.vcap-count{display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding:0 2px 6px}
+.vcap-count span{font-size:12px;color:var(--mu)}
+.vcap-count b{font-size:15px;color:var(--hi)}
+.vcap-count b small{font-size:11px;color:var(--mu);font-weight:400}
+.vcap-rewards{display:flex;flex-wrap:wrap;gap:6px}
+.vcap-rw{flex:1 1 40%;min-width:0;padding:6px 8px;border:1px solid #44434a;border-radius:6px;color:var(--mu);font-size:11px;line-height:1.45}
+.vcap-rw b{display:block;color:var(--sub)}
+.vcap-rw.is-on{border-color:var(--sub);background:var(--sub);color:var(--bg)}
+.vcap-rw.is-on b{color:var(--bg)}
+/* 미션 카드 */
+.vcap-card{max-width:440px;border-radius:999px 14px 14px 999px}
+.vcap-card>.vcap-in{display:flex;align-items:stretch;border:1px dashed var(--dash);border-radius:999px 10px 10px 999px}
+.vcap-no{flex:0 0 78px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:14px 0 14px 6px;border-radius:999px 0 0 999px;background-image:radial-gradient(circle at 26% 28%,rgba(233,234,238,.7) .9px,transparent 1.5px),radial-gradient(circle at 72% 20%,rgba(233,234,238,.55) .7px,transparent 1.3px),radial-gradient(circle at 78% 76%,rgba(233,234,238,.7) .9px,transparent 1.5px)}
+.vcap-no small{font-size:10px;letter-spacing:2px;line-height:1;color:var(--sub)}
+.vcap-no b{font-size:30px;line-height:1.1;color:var(--hi)}
+.vcap-body{flex:1 1 auto;min-width:0;padding:12px 15px 11px;border-left:1px solid var(--edge)}
+.vcap-cat{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.vcap-cat span{font-size:12px;font-weight:700;letter-spacing:1px;color:var(--sub)}
+.vcap-cat .vcap-v{width:24px;height:24px;line-height:20px;font-size:11px}
+.vcap-mission{margin-top:8px;font-size:14px;line-height:1.75;text-align:justify;color:var(--tx)}
+.vcap-acts{margin-top:10px;padding-top:8px;border-top:1px solid var(--ln);font-size:11px;line-height:2.1}
+.vcap-acts span{display:inline-block;padding:1px 11px;line-height:1.6;border-radius:999px;border:1px solid var(--chip);color:var(--sub);margin-right:4px}
+.vcap-acts span:first-child{background:var(--sub);border-color:var(--sub);color:var(--bg)}

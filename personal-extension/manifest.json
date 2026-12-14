@@ -1,0 +1,16 @@
+{
+  "kind": "marinara.personal-extension",
+  "version": 1,
+  "config": {
+    "name": "베일 캡슐 케이스",
+    "version": "1.0.0",
+    "description": "RP 메시지 속 §CASE | 객실 | 완료 … | 넘김 …§ 태그를 호텔 베일 캡슐 케이스 진행판으로, §CAPSULE | 번호 | 분류 | 미션§ 태그를 캡슐 미션 카드로 그려 줍니다. 완료 개수와 보상 달성은 확장이 직접 셉니다. 원문은 바꾸지 않고 보이는 모습만 바꾸며, 확장을 끄면 태그가 그대로 글자로 보입니다. 필요한 글꼴(마리나라 글꼴 설정에 등록): Gowun Batang.",
+    "runtime": "client",
+    "enabled": false,
+    "capabilities": [
+      "full_page_access"
+    ],
+    "cssPath": "extension.css",
+    "jsPath": "extension.js"
+  }
+}
